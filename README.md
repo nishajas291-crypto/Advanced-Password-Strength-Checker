@@ -1,7 +1,7 @@
 
 Advanced Password Strength Checker Tool v1.1
 
-A robust Python CLI tool designed to evaluate the strength of passwords by applying **advanced security rules. This tool helps developers, security professionals, and users enforce **strong password policies to prevent weak, predictable, or easily guessable passwords.
+A robust Python CLI tool designed to evaluate the strength of passwords by applying advanced security rules. This tool helps developers, security professionals, and users enforce strong password policies to prevent weak, predictable, or easily guessable passwords.
 
 Developed by Jas Nisha.
 
@@ -66,7 +66,15 @@ It is lightweight, cross-platform, and suitable for developers, security audits,
 
 ```bash
 git clone https://github.com/nishajas291-crypto/Advanced-password-strength-checker.git
+
+```
+```Move into project directory
 cd Advanced-password-strength-checker
+```
+```list all files the project directory
 ls
 password_checker.py
+```
+```Run the password strength checker tool using python
 python password_checker.py
+```
